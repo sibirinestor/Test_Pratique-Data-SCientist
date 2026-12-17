@@ -9,7 +9,7 @@ Ce dossier contient le travail réalisé pour le test technique : analyse de la 
 - `predictions.csv` : prédictions pour les 6 000 clients du test (`CustomerID`, `predicted_probability`).
 - `synthese.md` : note de synthèse destinée à un public non technique.
 - `DOCUMENTATION.md` : détail des choix de nettoyage, des tests statistiques et des résultats.
-- `roc_pr.png`, `calibration.png`, `feature_importance.png` : figures générées par le notebook.
+- `roc_pr.png`, `calibration.png`, `feature_importance.png` : figures obtenues dans le notebook.
 - `requirements.txt` : dépendances Python.
 
 ## Installation
